@@ -2,7 +2,7 @@
 
 class defaulter{
     defaulter(){
-        System.out.println("tera yaar bolda");       
+        System.out.println("tera yaar ");       
     }
     public static void main(String args[]){
         defaulter d = new defaulter();
